@@ -11,3 +11,4 @@
 
 
 # 집념
+- [설계](https://github.com/ruthetum/study/wiki/%5B%EC%A7%91%EB%85%90%5D-%EC%84%A4%EA%B3%84)
