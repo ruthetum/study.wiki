@@ -19,9 +19,3 @@
 
 # Blind Cafe
 
-
-# 집념
-- [설계](https://github.com/ruthetum/study/wiki/%5B%EC%A7%91%EB%85%90%5D-%EC%84%A4%EA%B3%84)
-
-# 책 정리
-- [대규모 시스템 설계 기초](https://github.com/ruthetum/study/wiki/%EB%8C%80%EA%B7%9C%EB%AA%A8-%EC%8B%9C%EC%8A%A4%ED%85%9C-%EC%84%A4%EA%B3%84-%EA%B8%B0%EC%B4%88)
