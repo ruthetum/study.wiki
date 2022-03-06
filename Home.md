@@ -1,9 +1,10 @@
 # Tool
 - [nGrinder 설치 및 실행](https://github.com/ruthetum/study/wiki/nGrinder)
 
-# Software
+# Software & Theory
 - [Kafka](https://github.com/ruthetum/study/tree/main/kafka)
 - [Redis](https://github.com/ruthetum/study/tree/main/redis)
+- [Design Pattern](https://github.com/ruthetum/study/wiki/Design-Pattern)
 
 # Question
 - [어떻게 MSA환경에서 RestDocs를 적용할까](https://github.com/ruthetum/study/wiki/%EC%96%B4%EB%96%BB%EA%B2%8C-MSA%ED%99%98%EA%B2%BD%EC%97%90%EC%84%9C-RestDocs%EB%A5%BC-%EC%A0%81%EC%9A%A9%ED%95%A0%EA%B9%8C)
