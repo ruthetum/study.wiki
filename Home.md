@@ -16,7 +16,9 @@
 - [시그널링 서버 만들기](https://github.com/stove-smooth/sgs-smooth/tree/main/src/backend/signaling)
 - [커뮤니티 서버 만들기](https://github.com/stove-smooth/sgs-smooth/tree/main/src/backend/community)
 - [알림 서버 만들기](https://github.com/stove-smooth/sgs-smooth/tree/main/src/backend/notification)
+    - [Spring MVC vs WebFlux 성능 비교해보기](https://github.com/ruthetum/study/tree/main/reactive/mvc%20vs%20webflux)
 - [마이크로서비스 간 통신하기(TCP, WebSocket, ...)](https://github.com/stove-smooth/messaging)
+- [Kafka를 이벤트 브로커로 활용하기](https://github.com/stove-smooth/godfka)
 
 # Blind Cafe
 
