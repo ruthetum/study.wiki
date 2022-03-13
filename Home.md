@@ -4,6 +4,7 @@
 # Software & Theory
 - [Kafka](https://github.com/ruthetum/study/tree/main/kafka)
 - [Redis](https://github.com/ruthetum/study/tree/main/redis)
+- [Netty](https://github.com/ruthetum/study/tree/main/netty)
 - [Design Pattern](https://github.com/ruthetum/study/wiki/Design-Pattern)
 
 # Question
