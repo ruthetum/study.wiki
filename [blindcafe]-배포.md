@@ -47,7 +47,7 @@ sudo docker rmi ruthetum/blindcafe:1.1.0
 sudo docker pull ruthetum/blindcafe:1.1.0
 
 # 도커 run
-docker run -d -p 8000:8000 --name /home/ec2-user:/config --name blindcafe ruthetum/blindcafe:1.1.0
+docker run -d -p 8000:8000 /home/ec2-user:/config --name blindcafe ruthetum/blindcafe:1.1.0
 
 # 사용하지 않는 불필요한 이미지 삭제
 docker rmi -f $(docker images -f "dangling=true" -q) || true
