@@ -61,3 +61,4 @@ $ sudo systemctl start jenkins //Jenkins 실행
 - Jenkins 설치 : https://yeonyeon.tistory.com/56
 - Jenkins 사용 : https://krksap.tistory.com/1806
 - EC2 프리티어에서 메모리 부족으로 Jenkins가 돌아가지 않을 때 : https://tape22.tistory.com/22
+- github & Jenkins & Docker 활용 CI/CD 구축 : https://backtony.github.io/spring/aws/2021-08-08-spring-cicd-1/
