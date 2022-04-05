@@ -25,7 +25,9 @@
         - Jenkins를 실행하기 위해 Local에서만 쓸지, 특정 서비스 계정을 만들지
     - `this account either does not have the privilege to logon as a service` 에러
         - Windows 관리 도구 - 로컬 보안 정책 - 로컬 정책- 사용자 권한 할당 - 서비스로 로그온 - 사용자 또는 그룹 추가 에서 사용자 추가
-
+4. port 선택
+5. 자신의 화면에 나온 경로에 들어가 initialAdminPassword를 확인하고 입력
+6. 계정 생성 후 사용
 
 </div>
 </details>
@@ -34,7 +36,21 @@
 <summary>Linux</summary>
 <div markdown="1">
 
+```shell
+$ java -version //버전 확인
+$ sudo apt-get install openjdk-11-jdk //java11 설치
 
+$ wget -q -O - https://pkg.jenkins.io/debian/jenkins-ci.org.key | sudo apt-key add -
+$ echo deb https://pkg.jenkins.io/debian-stable binary/ | sudo tee /etc/apt/sources.list.d/jenkins.list
+
+$ sudo apt-get update
+
+$ sudo apt-key adv --keyserver keyserver.ubuntu.com --recv-keys 대문자+숫자조합
+
+$ sudo apt-get install jenkins
+
+$ sudo systemctl start jenkins //Jenkins 실행
+```
 
 </div>
 </details>
