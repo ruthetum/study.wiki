@@ -1,5 +1,13 @@
 # Blindcafe 배포 과정
 
+## 로직 
+1. Github에 코드 푸시
+2. Main branch에 커밋되었을 때 Webhook으로 Jenkins에 알림
+3. Github의 코드를 받아 빌드, 테스트를 진행
+4. Dockerfile을 이용해서 이미지를 빌드하고 DockerHub에 푸시
+5. deploy.sh 실행
+    - deploy.sh에는 DockeHub에서 이미지를 받아오고 실행시키는 코드 포함
+6. deploy.sh 실행을 통해서 docker로 spring project 실행
 
 
 
