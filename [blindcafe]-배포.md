@@ -10,6 +10,46 @@
 6. deploy.sh 실행을 통해서 docker로 spring project 실행
 
 ## Jenkins 인스턴스 세팅
+
+
+## 운영용 인스턴스
+### Docker 세팅
+```
+패키지 업데이트
+sudo yum -y upgrade
+
+도커 설치
+sudo yum -y install docker
+
+도커 설치 작업이 잘 되었는지 버전 확인
+docker -v
+
+도커 시작
+sudo service docker start
+
+도커 그룹에 사용자 추가 -> docker가 그룹명, ec2-user가 사용자명
+sudo usermod -aG docker ec2-user
+```
+
+### deploy.sh 작성
+```
+# 가동중인 awsstudy 도커 중단 및 삭제
+sudo docker ps -a -q --filter "name=blindcafe" | grep -q . && docker stop blindcafe && docker rm blindcafe | true
+
+# 기존 이미지 삭제
+sudo docker rmi ruthetum/blindcafe:1.1.0
+
+# 도커허브 이미지 pull
+sudo docker pull ruthetum/blindcafe:1.1.0
+
+# 도커 run
+docker run -d -p 8000:8000 /home/ec2-user:/config --name blindcafe ruthetum/blindcafe:1.1.0
+
+# 사용하지 않는 불필요한 이미지 삭제
+docker rmi -f $(docker images -f "dangling=true" -q) || true
+```
+
+## 배포 인스턴스 
 > **프리티어의 경우 swapfile 설정을 통해 메모리 마련할 것**
 
 ### Docker 세팅
@@ -198,22 +238,3 @@ sh deploy.sh
     - `빌드 후 조치` - `delete workspace`
 
 ![image](https://user-images.githubusercontent.com/59307414/161947955-1b8a520b-bc14-4d98-afb3-15cd12138346.png)
-
-
-
-
-# 가동중인 awsstudy 도커 중단 및 삭제
-sudo docker ps -a -q --filter "name=blindcafe" | grep -q . && docker stop blindcafe && docker rm blindcafe | true
-
-# 기존 이미지 삭제
-sudo docker rmi ruthetum/blindcafe:1.1.0
-
-# 도커허브 이미지 pull
-sudo docker pull ruthetum/blindcafe:1.1.0
-
-# 도커 run
-docker run -d -p 8000:8000 /home/ec2-user:/config --name blindcafe ruthetum/blindcafe:1.1.0
-
-# 사용하지 않는 불필요한 이미지 삭제
-docker rmi -f $(docker images -f "dangling=true" -q) || true
-```
