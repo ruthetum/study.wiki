@@ -207,7 +207,7 @@ publish over ssh
 
 ```shell
 # 도커파일에 -t로 태그명을 주고 이미지를 빌드
-docker build -t ruthetum/blindcafe:1.1.0 blindcafe
+docker build -t ruthetum/blindcafe:1.1.0 .
 
 # 도커 로그인
 echo $PASSWORD | docker login -u $USERNAME --password-stdin
