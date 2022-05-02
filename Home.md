@@ -10,6 +10,7 @@
 
 # Question
 - [어떻게 MSA환경에서 RestDocs를 적용할까](https://github.com/ruthetum/study/wiki/%EC%96%B4%EB%96%BB%EA%B2%8C-MSA%ED%99%98%EA%B2%BD%EC%97%90%EC%84%9C-RestDocs%EB%A5%BC-%EC%A0%81%EC%9A%A9%ED%95%A0%EA%B9%8C)
+- [Apache vs Nginx](https://github.com/ruthetum/study/blob/main/nginx/compairson-apache-nginx.md)
 
 # Smilegate Dev Camp
 - [왜 WebRTC를 선택하게 되었나](https://github.com/stove-smooth/sgs-smooth/wiki/WebRTC%EB%A5%BC-%EC%84%A0%ED%83%9D%ED%95%9C-%EC%9D%B4%EC%9C%A0)
