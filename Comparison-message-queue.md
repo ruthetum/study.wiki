@@ -4,15 +4,15 @@
 
 일반적으로 많이 사용하는 kafka, rabbitmq와 더불어 이전에 전체적으로 사용 경험이 있었던 nats를 포함합니다.
 
-## 특징
-### Apache Kafka
-#### 소개
+# 특징
+## Apache Kafka
+### 소개
 2011년 링크드인에서 개발된 빅데이터를 처리하기 위한 오픈 소스 메시지 브로커(분산 메세징 시스템, 이벤트 스트리밍 플랫폼)
 
-#### 작성 언어
+### 작성 언어
 Java, Scala
 
-#### 주요 특징
+### 주요 특징
 High throughput
 - 많은 양의 데이터를 묶음 단위로 처리하는 배치로 빠르게 처리하기 때문에 높은 처리량을 보장
 
@@ -26,21 +26,21 @@ High Availbility
 - 클러스터 내 일부 서버에 장애가 발생하더라도 무중단으로 안전하고 지속적으로 데이터를 처리할 수 있음
 - 데이터 복제(replication)를 통해 고가용성 보장
 
-#### 사용 회사
+### 사용 회사
 - Apple, Netflix, Uber, PayPal, Spotify, Slack ...
 - More than 80% of all Fortune 100 companies trust, and use Kafka.
 
-### RabbitMQ
-#### 소개
+## RabbitMQ
+### 소개
 AMQP(Advanced Message Queuing Protocol)기반의 오픈 소스 메시지 브로커
 -  AMQP: MQ의 오픈소스에 기반한 표준 프로토콜 (특정 플랫폼에 종속된 프로토콜이 아님)
 
 메세지를 많은 사용자에게 전달하거나, 요청에 대한 처리 시간이 길 때, 요청을 다른 API에게 위임하고 빠른 응답을 할 때 많이 사용
 
-#### 작성 언어
+### 작성 언어
 Erlang
 
-#### 주요 특징
+### 주요 특징
 In-built Clustering
 - 하나의 노드에 장애가 발생하더라도 소비자와 생산자는 이벤트에서 계속 작동하고 추가 노드를 추가하여 메시징 처리량을 선형적으로 확장 가능
 
@@ -53,19 +53,19 @@ Reliability
 Management & Monitoring
 - 관리와 모니터링을 위한 편의 기능 제공
 
-#### 사용 회사
+### 사용 회사
 Raddit, CircleCI, Trivago, Runtastic ...
 
-### NATS
-#### 소개
+## NATS
+### 소개
 NATS는 클라우드 네이티브 애플리케이션, IoT 메시징 및 마이크로 서비스 아키텍처를 위한 단순하고 안전한 고성능 오픈 소스 메시징 브로커
 
 Kafka와 같이 Streaming 기반의 전송으로 Pub/Sub 기반의 데이터 처리가 가능
 
-#### 작성 언어
+### 작성 언어
 Go
 
-#### 주요 특징
+### 주요 특징
 High throughput
 - 타 오픈소스 메시지 브로커와 비교 시 우월한 성능 보유
 
@@ -75,11 +75,11 @@ Deploy anywhere
 Scalable
 - scale out 에 용이한 구조
 
-#### 사용 회사
+### 사용 회사
 Zenly, Teachable, LaunchDarkly ...
 
 
-## 비교
+# 비교
 ![image](https://img1.daumcdn.net/thumb/R1280x0/?scode=mtistory2&fname=https%3A%2F%2Fblog.kakaocdn.net%2Fdn%2FdZZVgo%2FbtrtLVoCBsc%2FBKVzrag6LtGf21av6GkgkK%2Fimg.png)
 
 메시지 큐를 선택하기 위해 아래 6가지 항목을 확인
@@ -94,7 +94,7 @@ Zenly, Teachable, LaunchDarkly ...
 
 (개별적으로 보안 관련 부분은 지원하고 있기 때문에 필요 시 활용 가능할 것으로 판단)
 
-### 언어 지원
+## 언어 지원
 고려하고 있는 모든 대상에 대해서 지원
 
 | Project | Compatibility | Reference |
@@ -103,7 +103,7 @@ Zenly, Teachable, LaunchDarkly ...
 | RabbitMQ | O | https://docs.nestjs.com/microservices/rabbitmq |
 | NATS | O | https://docs.nestjs.com/microservices/nats |
 
-### 처리량
+## 처리량
 ![image](https://s3.ap-northeast-2.amazonaws.com/zoyi-ghost/kr/2022/03/Untitled__1_-1648046959574.png)
 
 | Project | Throughput |
@@ -123,7 +123,7 @@ NATS Streaming(JetStream)의 경우 Kafka와 비슷한 처리량을 보임
 - 이에 대한 해법은 아니겠지만 zero payload 방식 적용 시 일정 부분 성능 개선 가능 (메시지 크기 감소)
 - zero payload 방식의 경우 본래 목적은 메세지 크기를 줄이기 위한 방법이라기보다는 (큐의 비순차성 또는 중복 전송으로 인한) 멱등성을 보장하기 위한 방식
 
-### 메세지 전달
+## 메세지 전달
 ![image](https://substackcdn.com/image/fetch/w_1456,c_limit,f_webp,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2F933ba5a8-cf94-4da2-86f2-53e2dc57d5cc_1999x1215.png)
 
 - At most once(최대 한번): 최대 한 번만 전송, 메시지를 한번만 전송하고 상대가 받았는지 받지 못했는지는 확인하지 않음
@@ -136,7 +136,7 @@ NATS Streaming(JetStream)의 경우 Kafka와 비슷한 처리량을 보임
 | RabbitMQ | At most once, At least once | 
 | NATS (with JetStream) | At most once, At least once, Exactly once | 
 
-### 고가용성
+## 고가용성
 > Availability = Uptime / ( Uptime + Downtime )
 - Availability(가용성): 애플리케이션 또는 시스템이 정상적으로 사용 가능한 정도
 - High Availability(고가용성): 긴 시간동안 지속적으로 운영이 가능한 시스템이나 컴포넌트 (available 99.999%)
@@ -148,7 +148,7 @@ NATS Streaming(JetStream)의 경우 Kafka와 비슷한 처리량을 보임
 | NATS (with JetStream) | 클러스터를 활용하여 가용성 보장 | 
 
 
-### 관리 및 모니터링
+## 관리 및 모니터링
 
 | Project | Management tools | Reference |
 |:---:|:---:|:---:|
@@ -157,7 +157,7 @@ NATS Streaming(JetStream)의 경우 Kafka와 비슷한 처리량을 보임
 | NATS (with JetStream) | API 형태로 metric을 제공하지만, 관리 및 모니터링에 용이하지 않음 | https://docs.nats.io/running-a-nats-service/nats_admin/monitoring |
 
 
-### 참고자료
+## 참고자료
 
 | Project | Github stars | Questions of Stackoverflow |
 |:---:|:---:|:---:|
@@ -167,7 +167,7 @@ NATS Streaming(JetStream)의 경우 Kafka와 비슷한 처리량을 보임
 
 오랜 기간 지속적으로 많이 사용되었던 kafka와 rabbitmq가 래퍼런스는 많음
 
-## 요약
+# 요약
 세 가지 메세지큐 모두 현재 기준으로 도입하는데 문제는 없음
 - 비동기 메세지 전송
 - 처리량
@@ -197,7 +197,7 @@ kafka와 rabbitmq를 비교할 때 트래픽의 크기가 많이 논의되었고
 
 - 그 외에 kafka는 자체 프로토콜, rabbitmq는 AMQP 기반이기 때문에 상대적으로 다양한 플랫폼과 호환될 수 있음
 
-## Reference
+# Reference
 > recommendation
 > - https://www.cloudamqp.com/blog/when-to-use-rabbitmq-or-apache-kafka.html
 > - https://www.projectpro.io/article/kafka-vs-rabbitmq/451
