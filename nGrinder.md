@@ -9,7 +9,7 @@
 - 관리할 에이전트를 승인하고 각 에이전트들이 부하를 발생시킬 수 있도록 제어
 - cf. https://github.com/naver/ngrinder/wiki/Controller-Configuration-Guide
 
-​### 에이전트
+### 에이전트
 - 컨트롤러의 제어에 따라 실제 부하를 발생
 - cf. https://github.com/naver/ngrinder/wiki/Agent-Configuration-Guide
 
